@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cinematokyo.com/</loc></url>
-  <url><loc>https://cinematokyo.com/cinema/athenee-francais/</loc></url>
   <url><loc>https://cinematokyo.com/cinema/atsugi-no-eigakan-kiki/</loc></url>
   <url><loc>https://cinematokyo.com/cinema/bunkamura/</loc></url>
   <url><loc>https://cinematokyo.com/cinema/chiba-gekijo/</loc></url>
@@ -99,6 +98,7 @@
   <url><loc>https://cinematokyo.com/film/110899-zigeunerweisen/</loc></url>
   <url><loc>https://cinematokyo.com/film/1111876-in-your-blood-hoki-naiden/</loc></url>
   <url><loc>https://cinematokyo.com/film/1112548-pictures-of-ghosts/</loc></url>
+  <url><loc>https://cinematokyo.com/film/1113922-last-song/</loc></url>
   <url><loc>https://cinematokyo.com/film/111479-cbgb/</loc></url>
   <url><loc>https://cinematokyo.com/film/1115085-enter-the-clones-of-bruce/</loc></url>
   <url><loc>https://cinematokyo.com/film/1115762-richland/</loc></url>
@@ -156,6 +156,7 @@
   <url><loc>https://cinematokyo.com/film/1226141-the-last-dance/</loc></url>
   <url><loc>https://cinematokyo.com/film/1228046-thee-michelle-gun-elephant-thee-movie-last-heaven-031011/</loc></url>
   <url><loc>https://cinematokyo.com/film/1228710-star-wars-the-mandalorian-and-grogu/</loc></url>
+  <url><loc>https://cinematokyo.com/film/1232278-she-is-going-to-be-a-mayor-on-the-movie/</loc></url>
   <url><loc>https://cinematokyo.com/film/1234601-direct-action/</loc></url>
   <url><loc>https://cinematokyo.com/film/1235212-curry-rice/</loc></url>
   <url><loc>https://cinematokyo.com/film/1235304-colours-of-time/</loc></url>
@@ -339,6 +340,7 @@
   <url><loc>https://cinematokyo.com/film/1621964-the-swan-and-the-bat/</loc></url>
   <url><loc>https://cinematokyo.com/film/1622204-chang-akio-fallen-leaves-in-sea/</loc></url>
   <url><loc>https://cinematokyo.com/film/1626-vivre-sa-vie/</loc></url>
+  <url><loc>https://cinematokyo.com/film/16306-la-planete-sauvage/</loc></url>
   <url><loc>https://cinematokyo.com/film/1631314-you-are-the-film/</loc></url>
   <url><loc>https://cinematokyo.com/film/1632015-to-you-in-the-beyond/</loc></url>
   <url><loc>https://cinematokyo.com/film/1637456-memorizu/</loc></url>
@@ -445,6 +447,7 @@
   <url><loc>https://cinematokyo.com/film/1816698-the-cover-girl/</loc></url>
   <url><loc>https://cinematokyo.com/film/1820368-the-day-he-retires/</loc></url>
   <url><loc>https://cinematokyo.com/film/1820858/</loc></url>
+  <url><loc>https://cinematokyo.com/film/1825490/</loc></url>
   <url><loc>https://cinematokyo.com/film/1827408-kanojo-ni-attara-yoroshiku-to/</loc></url>
   <url><loc>https://cinematokyo.com/film/1834-murder-my-sweet/</loc></url>
   <url><loc>https://cinematokyo.com/film/1841-lady-in-the-lake/</loc></url>
@@ -463,6 +466,7 @@
   <url><loc>https://cinematokyo.com/film/1954-58b00519/</loc></url>
   <url><loc>https://cinematokyo.com/film/1971-ef77cdd3/</loc></url>
   <url><loc>https://cinematokyo.com/film/198277-begin-again/</loc></url>
+  <url><loc>https://cinematokyo.com/film/198371-backdancers/</loc></url>
   <url><loc>https://cinematokyo.com/film/1991-c94c481d/</loc></url>
   <url><loc>https://cinematokyo.com/film/2-01e80a6d/</loc></url>
   <url><loc>https://cinematokyo.com/film/2-0dba985a/</loc></url>
@@ -532,6 +536,7 @@
   <url><loc>https://cinematokyo.com/film/268993-house-of-dust/</loc></url>
   <url><loc>https://cinematokyo.com/film/269-breathless/</loc></url>
   <url><loc>https://cinematokyo.com/film/26955-oasis/</loc></url>
+  <url><loc>https://cinematokyo.com/film/270055-love-letter/</loc></url>
   <url><loc>https://cinematokyo.com/film/275605-the-house-of-the-sleeping-virgins/</loc></url>
   <url><loc>https://cinematokyo.com/film/2767-les-amants-du-pont-neuf/</loc></url>
   <url><loc>https://cinematokyo.com/film/2786-pierrot-le-fou/</loc></url>
@@ -591,8 +596,11 @@
   <url><loc>https://cinematokyo.com/film/34689-the-barefoot-contessa/</loc></url>
   <url><loc>https://cinematokyo.com/film/348869-passion/</loc></url>
   <url><loc>https://cinematokyo.com/film/348875-the-depths/</loc></url>
+  <url><loc>https://cinematokyo.com/film/348879-the-sound-of-waves/</loc></url>
   <url><loc>https://cinematokyo.com/film/348881-intimacies/</loc></url>
   <url><loc>https://cinematokyo.com/film/348882-storytellers/</loc></url>
+  <url><loc>https://cinematokyo.com/film/348885-voices-from-the-waves-shinchimachi/</loc></url>
+  <url><loc>https://cinematokyo.com/film/348886-voices-from-the-waves-kesennuma/</loc></url>
   <url><loc>https://cinematokyo.com/film/35032-the-pirate/</loc></url>
   <url><loc>https://cinematokyo.com/film/3529-the-thin-man/</loc></url>
   <url><loc>https://cinematokyo.com/film/3543-bagdad-cafe/</loc></url>
@@ -728,6 +736,7 @@
   <url><loc>https://cinematokyo.com/film/519187-donbass/</loc></url>
   <url><loc>https://cinematokyo.com/film/519278-the-maiden-courtesan/</loc></url>
   <url><loc>https://cinematokyo.com/film/52302-matango/</loc></url>
+  <url><loc>https://cinematokyo.com/film/524268-in-tomoko-s-case/</loc></url>
   <url><loc>https://cinematokyo.com/film/524269-shomuni/</loc></url>
   <url><loc>https://cinematokyo.com/film/525599-daddy-on-a-rocking-boat/</loc></url>
   <url><loc>https://cinematokyo.com/film/52686-horus-prince-of-the-sun/</loc></url>
@@ -736,6 +745,7 @@
   <url><loc>https://cinematokyo.com/film/52980-battles-without-honor-and-humanity-deadly-fight-in-hiroshima/</loc></url>
   <url><loc>https://cinematokyo.com/film/53016-allemagne-90-neuf-zero/</loc></url>
   <url><loc>https://cinematokyo.com/film/530308-jigoku-bana/</loc></url>
+  <url><loc>https://cinematokyo.com/film/530336-the-perennial-weed/</loc></url>
   <url><loc>https://cinematokyo.com/film/530776-men-on-the-dragon/</loc></url>
   <url><loc>https://cinematokyo.com/film/531978-towering-waves/</loc></url>
   <url><loc>https://cinematokyo.com/film/533593-sentimental-mobsters/</loc></url>
@@ -782,6 +792,8 @@
   <url><loc>https://cinematokyo.com/film/63322-inspector-lavardin/</loc></url>
   <url><loc>https://cinematokyo.com/film/634-bridget-jones-s-diary/</loc></url>
   <url><loc>https://cinematokyo.com/film/6404-nosferatu-the-vampyre/</loc></url>
+  <url><loc>https://cinematokyo.com/film/64131-mauvais-sang/</loc></url>
+  <url><loc>https://cinematokyo.com/film/644712-street-dancer-3/</loc></url>
   <url><loc>https://cinematokyo.com/film/653474-monsieur-zivaco/</loc></url>
   <url><loc>https://cinematokyo.com/film/654295-the-minamata-mural/</loc></url>
   <url><loc>https://cinematokyo.com/film/6620-sabrina/</loc></url>
@@ -805,6 +817,7 @@
   <url><loc>https://cinematokyo.com/film/712178-gagarine/</loc></url>
   <url><loc>https://cinematokyo.com/film/713830-the-red-light-military-base/</loc></url>
   <url><loc>https://cinematokyo.com/film/717787-your-letter/</loc></url>
+  <url><loc>https://cinematokyo.com/film/718091-walden/</loc></url>
   <url><loc>https://cinematokyo.com/film/718498-aristocrats/</loc></url>
   <url><loc>https://cinematokyo.com/film/72592-honey-and-clover/</loc></url>
   <url><loc>https://cinematokyo.com/film/72778-hell-on-frisco-bay/</loc></url>
@@ -832,10 +845,12 @@
   <url><loc>https://cinematokyo.com/film/79707-children-who-chase-lost-voices/</loc></url>
   <url><loc>https://cinematokyo.com/film/801970-the-refuge/</loc></url>
   <url><loc>https://cinematokyo.com/film/80243-unknown-pleasures/</loc></url>
+  <url><loc>https://cinematokyo.com/film/80303-that-s-cheating-the-biggest-plan-in-history/</loc></url>
   <url><loc>https://cinematokyo.com/film/807-se7en/</loc></url>
   <url><loc>https://cinematokyo.com/film/8073-band-of-outsiders/</loc></url>
   <url><loc>https://cinematokyo.com/film/810765-to-your-majesty-the-emperor/</loc></url>
   <url><loc>https://cinematokyo.com/film/810770-to-your-majesty-the-emperor-2/</loc></url>
+  <url><loc>https://cinematokyo.com/film/8130-desperately-seeking-susan/</loc></url>
   <url><loc>https://cinematokyo.com/film/814785-g-storm/</loc></url>
   <url><loc>https://cinematokyo.com/film/822653-puella-magi-madoka-magica-the-movie-walpurgisnacht-rising/</loc></url>
   <url><loc>https://cinematokyo.com/film/830442-typhoon-furor/</loc></url>
@@ -893,6 +908,7 @@
   <url><loc>https://cinematokyo.com/film/964849-nightborn/</loc></url>
   <url><loc>https://cinematokyo.com/film/970348-the-old-oak/</loc></url>
   <url><loc>https://cinematokyo.com/film/972281-the-cricket-girl/</loc></url>
+  <url><loc>https://cinematokyo.com/film/976516-ningen-no-machi/</loc></url>
   <url><loc>https://cinematokyo.com/film/97989-neighboring-sounds/</loc></url>
   <url><loc>https://cinematokyo.com/film/98361-saravah-4k-restore-master-version/</loc></url>
   <url><loc>https://cinematokyo.com/film/999075-left-handed-girl/</loc></url>
@@ -1313,6 +1329,7 @@
   <url><loc>https://cinematokyo.com/film/z4k-69075f2b/</loc></url>
   <url><loc>https://cinematokyo.com/film/zenryoku-teteu-f098e6ed/</loc></url>
   <url><loc>https://cinematokyo.com/film/zi-deb2d3c4/</loc></url>
+  <url><loc>https://cinematokyo.com/film/zoo-1985-dd88a5f8/</loc></url>
   <url><loc>https://cinematokyo.com/today/</loc></url>
   <url><loc>https://cinematokyo.com/tonight/</loc></url>
   <url><loc>https://cinematokyo.com/weekend/</loc></url>
